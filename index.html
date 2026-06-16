@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>再談失智症治療：新藥來了，然後呢？| 邱智勇醫師</title>
+  <meta name="description" content="台灣新型失智症藥物上市，費用超過百萬、副作用不低、只適合極早期患者。榮總神經內科出身、哈佛碩士、阿茲海默症專利持有人邱智勇醫師，談新藥之外的整合治療選項。" />
+  <meta name="keywords" content="失智症,阿茲海默症,整合醫療,失智症治療,巴金森症,邱智勇醫師,永暉診所,光生物調節,粒腺體治療,失智症新藥,欣智樂,Kisunla" />
+  <meta property="og:title" content="再談失智症治療：新藥來了，然後呢？| 邱智勇醫師" />
+  <meta property="og:description" content="失智症不是單一病理路徑的疾病。新藥只補了其中一個破口——榮總神經內科・哈佛碩士・阿茲海默專利持有人邱智勇醫師，談整合神經醫學的多軸線思路。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="article:author" content="邱智勇醫師" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <style>
+    :root {
+      --ink: #1a1a2e;
+      --ink-light: #4a4a6a;
+      --accent: #2c6e8a;
+      --accent-light: #e8f4f8;
+      --border: #dde8ed;
+      --bg: #ffffff;
+      --bg-soft: #f7fafc;
+      --serif: 'Georgia', 'Times New Roman', '新細明體', serif;
+      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', '微軟正黑體', sans-serif;
+      --max-w: 720px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    /* ── Site Header ── */
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .site-header .clinic-name { font-size: 14px; color: var(--accent); font-weight: 600; letter-spacing: 0.04em; }
+    .site-header .divider { color: var(--border); }
+    .site-header .section-tag { font-size: 13px; color: var(--ink-light); }
+
+    /* ── Wrapper ── */
+    .article-wrapper {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── Meta / Tags ── */
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 4px;
+      letter-spacing: 0.06em;
+    }
+    .meta-date { font-size: 13px; color: var(--ink-light); }
+
+    /* ── Title ── */
+    h1.article-title {
+      font-family: var(--serif);
+      font-size: clamp(26px, 5vw, 38px);
+      line-height: 1.35;
+      color: var(--ink);
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .article-subtitle {
+      font-size: 18px;
+      color: var(--ink-light);
+      line-height: 1.6;
+      margin-bottom: 32px;
+      border-left: 3px solid var(--accent);
+      padding-left: 16px;
+    }
+
+    /* ── Author strip ── */
+    .author-strip {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 20px;
+      background: var(--bg-soft);
+      border-radius: 8px;
+      margin-bottom: 36px;
+      border: 1px solid var(--border);
+    }
+    .author-avatar {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: var(--accent);
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 20px; font-weight: 700; flex-shrink: 0;
+    }
+    .author-info .name { font-weight: 700; font-size: 15px; color: var(--ink); }
+    .author-info .title { font-size: 13px; color: var(--ink-light); margin-top: 2px; }
+
+    /* ── HERO STATS ── */
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin: 8px 0 48px;
+    }
+    .hero-stat {
+      background: var(--bg);
+      padding: 26px 16px;
+      text-align: center;
+    }
+    .hero-stat:first-child { background: var(--accent); }
+    .hero-stat:first-child .stat-num,
+    .hero-stat:first-child .stat-unit { color: white; }
+    .hero-stat:first-child .stat-desc { color: rgba(255,255,255,0.78); }
+    .stat-num {
+      font-family: var(--serif);
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+      display: block;
+    }
+    .stat-unit {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      display: block;
+      margin-top: 3px;
+      letter-spacing: 0.04em;
+    }
+    .stat-desc {
+      font-size: 12px;
+      color: var(--ink-light);
+      margin-top: 8px;
+      line-height: 1.45;
+    }
+
+    /* ── Section label ── */
+    .section-label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      margin-top: 48px;
+    }
+
+    hr.section-divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 44px 0 0;
+    }
+
+    /* ── Body text ── */
+    .article-body h2 {
+      font-family: var(--serif);
+      font-size: 22px;
+      color: var(--ink);
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .article-body p { margin-bottom: 20px; color: var(--ink); }
+    .article-body ul, .article-body ol { padding-left: 24px; margin-bottom: 20px; }
+    .article-body li { margin-bottom: 8px; }
+
+    /* ── Mechanism cards ── */
+    .mechanism-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 12px;
+      margin: 20px 0 28px;
+    }
+    .mechanism-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: var(--bg-soft);
+    }
+    .mechanism-card .icon { font-size: 22px; margin-bottom: 8px; }
+    .mechanism-card .card-title { font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+    .mechanism-card .card-desc { font-size: 13px; color: var(--ink-light); line-height: 1.5; }
+
+    /* ── Target coverage visualization ── */
+    .target-viz-wrap {
+      margin: 28px 0 8px;
+    }
+    .target-viz-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-light);
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+    .target-viz { display: flex; flex-direction: column; gap: 8px; }
+    .target-item { display: flex; align-items: center; gap: 10px; }
+    .target-name {
+      font-size: 13px;
+      width: 128px;
+      flex-shrink: 0;
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .target-bar-track {
+      flex: 1;
+      background: #eef2f5;
+      border-radius: 4px;
+      height: 30px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+    .target-bar {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      font-size: 12px;
+      font-weight: 600;
+      width: 100%;
+      white-space: nowrap;
+    }
+    .target-bar.covered { background: var(--accent); color: white; }
+    .target-bar.uncovered { background: transparent; color: #aabcc8; }
+    .target-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      width: 52px;
+      text-align: center;
+    }
+    .target-badge.yes { background: var(--accent); color: white; }
+    .target-badge.no { background: #eef2f5; color: #9aacb8; border: 1px solid var(--border); }
+
+    /* ── Drug reality cards ── */
+    .drug-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 20px 0 28px;
+    }
+    .drug-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 16px 14px;
+      background: var(--bg-soft);
+    }
+    .drug-card.alert {
+      border-color: #e0b89a;
+      background: #fdf8f2;
+    }
+    .drug-card .dc-icon { font-size: 22px; margin-bottom: 8px; display: block; }
+    .drug-card .dc-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-light);
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .drug-card .dc-value {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .drug-card.alert .dc-value { color: #b06820; }
+    .drug-card .dc-note { font-size: 12px; color: var(--ink-light); margin-top: 5px; line-height: 1.45; }
+
+    /* ── Callout ── */
+    .callout {
+      background: var(--accent-light);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 24px 0 28px;
+    }
+    .callout p { margin: 0; font-size: 15px; color: var(--ink); }
+    .callout strong { color: var(--accent); }
+
+    /* ── Research direction cards ── */
+    .research-cards { display: flex; flex-direction: column; gap: 12px; margin: 20px 0 28px; }
+    .research-card {
+      display: flex;
+      gap: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 18px 16px;
+      background: var(--bg);
+    }
+    .research-card.patent {
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+    .rc-num {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--accent); color: white;
+      font-size: 15px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: 2px;
+    }
+    .rc-body {}
+    .rc-subtitle {
+      font-size: 11px; font-weight: 700; color: var(--accent);
+      letter-spacing: 0.07em; margin-bottom: 4px;
+    }
+    .rc-title { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+    .rc-desc { font-size: 14px; color: var(--ink-light); line-height: 1.65; margin: 0; }
+    .research-card.patent .rc-desc { color: var(--ink); }
+
+    /* ── Pull quote ── */
+    .pull-quote { margin: 36px 0; padding: 0 0 0 20px; border-left: 4px solid var(--accent); }
+    .pull-quote p {
+      font-family: var(--serif); font-size: 20px;
+      line-height: 1.55; color: var(--ink); font-style: italic; margin: 0;
+    }
+
+    /* ── Consider list ── */
+    .consider-list { list-style: none; padding: 0; margin: 16px 0 28px; display: flex; flex-direction: column; gap: 10px; }
+    .consider-list li {
+      display: flex; gap: 14px; align-items: flex-start;
+      padding: 14px 16px;
+      background: var(--bg-soft);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .consider-icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+    .consider-text strong { display: block; font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 2px; }
+    .consider-text span { font-size: 13px; color: var(--ink-light); line-height: 1.5; display: block; }
+
+    /* ── Author bio ── */
+    .author-bio {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 28px 24px;
+      margin: 48px 0 32px;
+    }
+    .bio-header { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 16px; }
+    .bio-avatar {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: var(--accent);
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 26px; font-weight: 700; flex-shrink: 0;
+    }
+    .bio-name { font-size: 20px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+    .bio-title-line { font-size: 14px; color: var(--accent); font-weight: 600; }
+    .credential-list { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 7px; }
+    .credential-list li { font-size: 14px; color: var(--ink-light); padding-left: 20px; position: relative; }
+    .credential-list li::before { content: '▸'; color: var(--accent); position: absolute; left: 0; }
+    .credential-list li strong { color: var(--ink); }
+
+    /* ── CTA ── */
+    .cta-box {
+      background: var(--accent); color: white;
+      border-radius: 10px; padding: 28px 28px 24px; text-align: center;
+    }
+    .cta-box h3 { font-size: 18px; margin-bottom: 8px; color: white; }
+    .cta-box p { font-size: 14px; opacity: 0.88; margin-bottom: 18px; color: white; }
+    .cta-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 10px 22px; border-radius: 6px;
+      font-size: 14px; font-weight: 700; text-decoration: none; transition: opacity 0.15s;
+    }
+    .btn:hover { opacity: 0.85; }
+    .btn-white { background: white; color: var(--accent); }
+    .btn-outline { background: transparent; color: white; border: 2px solid rgba(255,255,255,0.7); }
+
+    /* ── Footer ── */
+    .article-footer {
+      margin-top: 48px; padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 12px; color: var(--ink-light); line-height: 1.6;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 600px) {
+      body { font-size: 16px; }
+      .article-wrapper { padding: 32px 18px 60px; }
+      .hero-stats { grid-template-columns: 1fr; }
+      .drug-cards { grid-template-columns: 1fr; }
+      .mechanism-grid { grid-template-columns: 1fr 1fr; }
+      .target-name { width: 100px; font-size: 12px; }
+      .cta-buttons { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <span class="clinic-name">永暉診所 Everay Clinic</span>
+  <span class="divider">|</span>
+  <span class="section-tag">醫師觀點</span>
+</header>
+
+<main class="article-wrapper">
+
+  <div class="article-meta">
+    <span class="tag">失智症</span>
+    <span class="tag">整合神經醫學</span>
+    <span class="meta-date">2026 年 6 月・邱智勇醫師</span>
+  </div>
+
+  <h1 class="article-title">再談失智症治療：新藥來了，然後呢？</h1>
+  <p class="article-subtitle">這幾個月被問到最多的問題，讓我決定把這個主題整理得更完整一些。</p>
+
+  <div class="author-strip">
+    <div class="author-avatar">邱</div>
+    <div class="author-info">
+      <div class="name">邱智勇 醫師，MD・Harvard MPH</div>
+      <div class="title">永暉診所院長・整合神經醫學・失智症專利研究者</div>
+    </div>
+  </div>
+
+  <!-- ── HERO STATS ── -->
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="stat-num">+1萬</span>
+      <span class="stat-unit">人／年</span>
+      <div class="stat-desc">台灣每年新增失智症患者數</div>
+    </div>
+    <div class="hero-stat">
+      <span class="stat-num">99%</span>
+      <span class="stat-unit">研發失敗率</span>
+      <div class="stat-desc">過去 20 年失智症新藥計畫</div>
+    </div>
+    <div class="hero-stat">
+      <span class="stat-num">5個</span>
+      <span class="stat-unit">病理機制</span>
+      <div class="stat-desc">相互纏繞、彼此加速</div>
+    </div>
+  </div>
+
+  <div class="article-body">
+
+    <p>這幾個月，我在診間被問到最多的問題是：「邱醫師，我爸爸／我媽媽，那個新藥適合他嗎？」</p>
+    <p>這個問題背後有集體焦慮。台灣每年新增超過一萬名失智症患者，名人健康傳聞在社群燒開，加上二十年來首度有新型阿茲海默症藥物在台上市——任何有長輩的家庭都很難不被觸動。</p>
+    <p>我之前發過一篇談失智症新藥的貼文，這篇打算說得更完整一些。</p>
+
+    <hr class="section-divider" />
+    <div class="section-label">Section 01</div>
+    <h2>21 世紀最燒錢、最少成功的新藥戰場</h2>
+
+    <p>以前說過這件事，但值得再說一次：21 世紀以來，全球投入失智症新藥研發的資源堪稱天文數字。數千億美元，數百項臨床試驗。結果，超過 99% 的新藥計畫失敗。</p>
+    <p>這不是科學不努力，而是因為——<strong>失智症根本不是一條單一病理路徑的疾病。</strong></p>
+    <p>我一直很喜歡引用美國醫師 Dr. Bredesen 的比喻：阿茲海默症就像一間屋頂有三十多個破口的漏水房子。主流新藥策略多年來押注在「清除腦中澱粉樣蛋白」，等於試圖補其中一個洞。其他的破口怎麼辦？這是問題的核心。</p>
+    <p>失智症至少涉及五個相互纏繞的病理機制：</p>
+
+    <div class="mechanism-grid">
+      <div class="mechanism-card">
+        <div class="icon">⚡</div>
+        <div class="card-title">粒線體能量危機</div>
+        <div class="card-desc">神經細胞的發電廠效能衰退，ATP 供應不足，腦部進入慢性能量赤字</div>
+      </div>
+      <div class="mechanism-card">
+        <div class="icon">🩸</div>
+        <div class="card-title">腦血管循環障礙</div>
+        <div class="card-desc">微循環受損、血氧供應不足，神經元逐漸凋亡</div>
+      </div>
+      <div class="mechanism-card">
+        <div class="icon">🧬</div>
+        <div class="card-title">毒性蛋白堆積</div>
+        <div class="card-desc">澱粉樣蛋白與 tau 蛋白異常沉積——這是新藥主攻的靶點</div>
+      </div>
+      <div class="mechanism-card">
+        <div class="icon">🔒</div>
+        <div class="card-title">血腦屏障（BBB）損傷</div>
+        <div class="card-desc">屏障功能下降，有害物質滲入腦部，神經炎症惡化</div>
+      </div>
+      <div class="mechanism-card">
+        <div class="icon">🔥</div>
+        <div class="card-title">慢性神經炎症</div>
+        <div class="card-desc">免疫細胞持續活化，形成惡性循環，加速退化</div>
+      </div>
+    </div>
+
+    <!-- 1 vs 5 visualization -->
+    <div class="target-viz-wrap">
+      <div class="target-viz-label">現有新藥的覆蓋範圍：5 個機制中的 1 個</div>
+      <div class="target-viz">
+        <div class="target-item">
+          <div class="target-name">🧬 毒性蛋白堆積</div>
+          <div class="target-bar-track">
+            <div class="target-bar covered">新藥靶點（澱粉樣蛋白）</div>
+          </div>
+          <span class="target-badge yes">覆蓋</span>
+        </div>
+        <div class="target-item">
+          <div class="target-name">⚡ 粒線體能量</div>
+          <div class="target-bar-track">
+            <div class="target-bar uncovered">尚無主流藥物</div>
+          </div>
+          <span class="target-badge no">未覆蓋</span>
+        </div>
+        <div class="target-item">
+          <div class="target-name">🩸 腦血管循環</div>
+          <div class="target-bar-track">
+            <div class="target-bar uncovered">尚無主流藥物</div>
+          </div>
+          <span class="target-badge no">未覆蓋</span>
+        </div>
+        <div class="target-item">
+          <div class="target-name">🔒 血腦屏障</div>
+          <div class="target-bar-track">
+            <div class="target-bar uncovered">尚無主流藥物</div>
+          </div>
+          <span class="target-badge no">未覆蓋</span>
+        </div>
+        <div class="target-item">
+          <div class="target-name">🔥 神經炎症</div>
+          <div class="target-bar-track">
+            <div class="target-bar uncovered">尚無主流藥物</div>
+          </div>
+          <span class="target-badge no">未覆蓋</span>
+        </div>
+      </div>
+    </div>
+
+    <hr class="section-divider" />
+    <div class="section-label">Section 02</div>
+    <h2>新藥的曙光，和它真實的限制</h2>
+
+    <p>今年台灣正式引進阿茲海默症單株抗體藥物，我一直用「曙光」來形容它。但曙光不等於晴天，有幾個現實家屬應該清楚：</p>
+
+    <div class="drug-cards">
+      <div class="drug-card alert">
+        <span class="dc-icon">💰</span>
+        <div class="dc-label">完整療程費用</div>
+        <div class="dc-value">100–150萬</div>
+        <div class="dc-note">新台幣，目前全自費</div>
+      </div>
+      <div class="drug-card">
+        <span class="dc-icon">👤</span>
+        <div class="dc-label">適用對象</div>
+        <div class="dc-value">極早期</div>
+        <div class="dc-note">僅限輕度認知障礙，已超過窗口者不適用</div>
+      </div>
+      <div class="drug-card">
+        <span class="dc-icon">⏱</span>
+        <div class="dc-label">臨床試驗效果</div>
+        <div class="dc-value">延緩 5–7 個月</div>
+        <div class="dc-note">是「延緩病程」，不是治癒</div>
+      </div>
+      <div class="drug-card alert">
+        <span class="dc-icon">⚠️</span>
+        <div class="dc-label">副作用發生率</div>
+        <div class="dc-value">30–40%</div>
+        <div class="dc-note">可能出現腦水腫或微出血，需定期 MRI 追蹤</div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <p><strong>說清楚：</strong>這不是要否定新藥的價值。對符合條件的早期患者，它確實是目前科學依據最強的選項之一。但「最新」不等於「最適合每一個人」，這個判斷必須個別評估。</p>
+    </div>
+
+    <hr class="section-divider" />
+    <div class="section-label">Section 03</div>
+    <h2>我這幾年在做什麼</h2>
+
+    <p>坦白說，我從前幾年就在嘗試失智症的整合治療，當時自己形容是「小孩騎大車」。因為腦部的機制實在太複雜，稍有不慎就容易陷入盲點。後來修改策略，先從相對單純的疾病著手——自律神經、視神經、顏面神經——再把失智和巴金森症重新拉回來。</p>
+    <p>現在診間的整合思路，是試圖從幾個不同的軸線同時介入：</p>
+
+    <div class="research-cards">
+      <div class="research-card">
+        <div class="rc-num">01</div>
+        <div class="rc-body">
+          <div class="rc-subtitle">光生物調節・能量醫學</div>
+          <div class="rc-title">粒線體修復：PBM 光療</div>
+          <p class="rc-desc">用特定波長的光能刺激粒線體，改善神經細胞的能量代謝。國際上近年陸續有研究探索其在神經退化疾病的應用，這也是我投入建置光電設備、持續關注的研究方向之一。</p>
+        </div>
+      </div>
+      <div class="research-card">
+        <div class="rc-num">02</div>
+        <div class="rc-body">
+          <div class="rc-subtitle">體外反搏・靜脈光療</div>
+          <div class="rc-title">腦血管研究：EECP + ILIB</div>
+          <p class="rc-desc">EECP（體外反搏）與 ILIB（靜脈血管氦氖雷射）是目前用於腦血管循環研究的工具之一。腦血流不足與神經退化的關聯，是整合神經醫學中持續被探索的方向。</p>
+        </div>
+      </div>
+      <div class="research-card">
+        <div class="rc-num">03</div>
+        <div class="rc-body">
+          <div class="rc-subtitle">細胞療法・前沿研究</div>
+          <div class="rc-title">血腦屏障（BBB）修復研究</div>
+          <p class="rc-desc">涉及羊水來源幹細胞在 BBB 修復上的潛在應用。屏障功能的維護，直接關係到腦部的慢性發炎狀態——這是目前仍在研究探索的前沿方向。</p>
+        </div>
+      </div>
+      <div class="research-card">
+        <div class="rc-num">04</div>
+        <div class="rc-body">
+          <div class="rc-subtitle">HRV 監測・自律神經</div>
+          <div class="rc-title">自律神經調節</div>
+          <p class="rc-desc">睡眠品質和失智風險的關係，有越來越多研究在探討。透過心率變異度（HRV）客觀監測自律神經狀態，是近年整合神經醫學評估中較受關注的工具之一。</p>
+        </div>
+      </div>
+      <div class="research-card patent">
+        <div class="rc-num">05</div>
+        <div class="rc-body">
+          <div class="rc-subtitle">台灣專利・學術合作</div>
+          <div class="rc-title">菇蕈多醣體研究</div>
+          <p class="rc-desc">幾年前我和台大終身特聘教授陳秀男博士合作，進行高純度菇蕈多醣延緩失智的研究開發。去年，台灣經濟部智財局正式核准了這項阿茲海默症應用的專利。研究方向著重於補充性、長期性的腦神經保健支持，目前仍在持續探索中。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pull-quote">
+      <p>「失智症不是等著被治癒的疾病，而是需要長期調養、多方向同時介入的狀態。」</p>
+    </div>
+
+    <hr class="section-divider" />
+    <div class="section-label">Section 04</div>
+    <h2>什麼時候建議尋求神經科評估？</h2>
+
+    <ul class="consider-list">
+      <li>
+        <span class="consider-icon">🧬</span>
+        <div class="consider-text">
+          <strong>有家族史或高風險因子</strong>
+          <span>家族中有失智症病史，或本身有三高、長期睡眠障礙、腦血管疾病等風險因子，建議及早做認知功能評估，而非等出現症狀才就醫</span>
+        </div>
+      </li>
+      <li>
+        <span class="consider-icon">📋</span>
+        <div class="consider-text">
+          <strong>出現記憶或認知改變</strong>
+          <span>近期記憶明顯退步、語言表達困難、方向感變差、日常決策能力下降，都是建議接受神經科評估的時機</span>
+        </div>
+      </li>
+      <li>
+        <span class="consider-icon">💊</span>
+        <div class="consider-text">
+          <strong>已在服藥但希望更全面地了解病情</strong>
+          <span>目前使用傳統失智症藥物的患者，若想更系統性地了解自身的病理狀態與多面向風險，定期神經科追蹤有其必要性</span>
+        </div>
+      </li>
+      <li>
+        <span class="consider-icon">🧠</span>
+        <div class="consider-text">
+          <strong>巴金森症患者</strong>
+          <span>巴金森症與失智症在神經病理機制上高度重疊，建議由神經科醫師進行認知功能的定期評估與追蹤</span>
+        </div>
+      </li>
+      <li>
+        <span class="consider-icon">🤝</span>
+        <div class="consider-text">
+          <strong>家屬的不確定感</strong>
+          <span>照顧者對長輩的狀況有疑慮、不知道下一步怎麼做——這本身就是一個足夠充分的就診理由，不需要等到確診才開口</span>
+        </div>
+      </li>
+    </ul>
+
+    <hr class="section-divider" />
+    <div class="section-label" style="margin-top:44px;">結語</div>
+    <h2>最後想說的</h2>
+
+    <p>距離失智症真正的答案，或許還很遙遠。但我相信醫療追求的，不只是延長生命，而是延長健康的歲月；不只是治療疾病，而是維持大腦、免疫與身體之間的平衡。</p>
+    <p>對大多數家庭來說，及早評估、及早介入，是目前醫學最一致的建議。若有相關疑慮，建議尋求神經科或相關專科醫師的個別評估。</p>
+
+  </div>
+
+  <hr class="section-divider" />
+
+  <!-- Author Bio -->
+  <div class="author-bio">
+    <div class="bio-header">
+      <div class="bio-avatar">邱</div>
+      <div>
+        <div class="bio-name">邱智勇 醫師</div>
+        <div class="bio-title-line">Dr. Chih-Yung Chiu, MD・Harvard University</div>
+      </div>
+    </div>
+    <ul class="credential-list">
+      <li><strong>永暉診所（Everay Clinic）</strong>創辦人暨院長，台北市中山區</li>
+      <li><strong>台北榮民總醫院</strong>神經內科</li>
+      <li><strong>哈佛大學</strong>碩士（Harvard University, USA）</li>
+      <li><strong>阿茲海默症菇類多醣體應用</strong>專利持有人</li>
+      <li><strong>整合神經光電生理重置模型（NPPR Model）</strong>開發者</li>
+      <li>腦血管幹細胞輔助療法・羊水幹細胞 BBB 修復研究・巴金森症老藥新用研究開發</li>
+      <li>臨床核心信念：現實期望・倫理醫療・以患者為中心的決策</li>
+    </ul>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-box">
+    <h3>關於永暉診所</h3>
+    <p>永暉診所位於台北市中山區，以整合神經醫學為核心，更多資訊請見官方網站。</p>
+    <div class="cta-buttons">
+      <a href="https://everay-clinic.com" target="_blank" class="btn btn-white">永暉診所官方網站</a>
+      <a href="https://www.facebook.com/esliteclinic0820" target="_blank" class="btn btn-outline">Facebook 專頁</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="article-footer">
+    <p>本文為醫師個人臨床觀點分享，僅供衛生教育參考，不構成個別醫療建議。如有相關症狀，請尋求專業醫師評估。</p>
+    <p style="margin-top:8px;">© 永暉診所 Everay Clinic・台北市中山區林森北路 612 號 3 樓</p>
+    <p style="margin-top:4px;">
+      <a href="https://everay-clinic.com" style="color:var(--accent);">官方網站</a>・
+      <a href="https://www.facebook.com/esliteclinic0820" style="color:var(--accent);">Facebook</a>
+    </p>
+  </div>
+
+</main>
+</body>
+</html>
